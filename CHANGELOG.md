@@ -2,6 +2,11 @@
 
 All notable releases and documented updates to The Chronoferra Theory public research portal, manuscript archive, and reproducibility assets are recorded here.
 
+## [1.0.1] - 2026-12-30
+
+### Updated
+- Updated the central **Publications & Research Articles** directory and **Follow the Research** links in `index.html` and `README.md` with verified public URLs across Medium (`medium.com/chronoferra-theory`), Substack (`chronoferratheory.substack.com`), and Internet Archive (`archive.org/details/chronoferra-theory-research-paper`), including links to *Understanding the Chronoferra Theory* companion guide (PDF, HTML, and Markdown).
+
 ## [1.0.0] - 2026-12-30
 
 ### Added

@@ -17,8 +17,10 @@
 <p align="center">
   <a href="https://anyexpjay.github.io/chronoferra-theory/"><strong>Live Research Website</strong></a> ·
   <a href="publications/Chronoferra_Theory_Research_Paper.pdf"><strong>Download Full 56-Page Paper (PDF, 939 KB)</strong></a> ·
-  <a href="RESEARCH_SCOPE.md"><strong>Research Scope &amp; Audit</strong></a> ·
-  <a href="REFERENCES.md"><strong>References</strong></a> ·
+  <a href="https://archive.org/details/chronoferra-theory-research-paper"><strong>Internet Archive</strong></a> ·
+  <a href="https://medium.com/chronoferra-theory"><strong>Medium Publication</strong></a> ·
+  <a href="https://chronoferratheory.substack.com/"><strong>Substack Research Notes</strong></a> ·
+  <a href="RESEARCH_SCOPE.md"><strong>Research Scope</strong></a> ·
   <a href="CITATION.cff"><strong>Cite (CFF)</strong></a>
 </p>
 
@@ -139,6 +141,28 @@ chronoferra-theory/
 │   └── article-covers/                        # Custom editorial covers for Medium & Substack series
 └── .github/workflows/pages.yml                # GitHub Pages deployment workflow
 ```
+
+---
+
+## Publications & Cross-Platform Research Directory
+
+### A. Complete Research Papers & Archival Preservation
+- **Research Paper (GitHub Pages Direct PDF):** [The Chronoferra Theory — Comprehensive Research Paper (v1.0, 30 Dec 2026)](publications/Chronoferra_Theory_Research_Paper.pdf)
+- **Internet Archive Preservation Item:** [archive.org/details/chronoferra-theory-research-paper](https://archive.org/details/chronoferra-theory-research-paper) (contains the primary 56-page PDF plus the companion explanatory guide *Understanding the Chronoferra Theory* in [PDF](https://archive.org/download/chronoferra-theory-research-paper/Understanding_the_Chronoferra_Theory.pdf), [HTML](https://archive.org/download/chronoferra-theory-research-paper/Understanding_the_Chronoferra_Theory.html), and [Markdown](https://archive.org/download/chronoferra-theory-research-paper/Understanding_the_Chronoferra_Theory.md))
+
+### B. Medium Research Series ([medium.com/chronoferra-theory](https://medium.com/chronoferra-theory))
+1. [Introducing the Chronoferra Theory: A Proposed Framework for Time, Space and Dimensional Reality](https://medium.com/chronoferra-theory/introducing-the-chronoferra-theory-a-proposed-framework-for-time-space-and-dimensional-reality-7525c8187b6e)
+2. [The Chronoferra Crack: Exploring the Hypothesis of a Void Beyond Conventional Spacetime](https://medium.com/chronoferra-theory/the-chronoferra-crack-exploring-the-hypothesis-of-a-void-beyond-conventional-spacetime-1e21e6fa433d)
+3. [The Threads of Time: Understanding Chronoferra's Proposed Multidimensional Timeline Architecture](https://medium.com/chronoferra-theory/the-threads-of-time-understanding-chronoferras-proposed-multidimensional-timeline-architecture-ce23e17497dc)
+4. [The JAY Constant and Chronoferra Unified Equation: Examining the Mathematical Framework](https://medium.com/chronoferra-theory/the-jay-constant-and-chronoferra-unified-equation-examining-the-mathematical-framework-3353a8517f67)
+5. [From Conceptual Theory to Testable Physics: The Future Research Roadmap of Chronoferra](https://medium.com/chronoferra-theory/from-conceptual-theory-to-testable-physics-the-future-research-roadmap-of-chronoferra-3c4c87a2a7b5)
+
+### C. Substack Research Notes ([chronoferratheory.substack.com](https://chronoferratheory.substack.com/))
+1. [Why I Developed the Chronoferra Theory: Exploring the Structure of Time and Reality](https://chronoferratheory.substack.com/p/why-i-developed-the-chronoferra-theory)
+2. [Inside the Chronoferra Model: A Step-by-Step Explanation of the Five Proposed Stages](https://chronoferratheory.substack.com/p/inside-the-chronoferra-model-a-step)
+3. [The JAY Constant: What the Mathematics Proposes and What Still Needs to Be Solved](https://chronoferratheory.substack.com/p/the-jay-constant-what-the-mathematics)
+4. [Black Holes, Wormholes and the Big Bang Through the Chronoferra Framework](https://chronoferratheory.substack.com/p/black-holes-wormholes-and-the-big)
+5. [The Unanswered Questions of Chronoferra: What Must Be Proven Next?](https://chronoferratheory.substack.com/p/the-unanswered-questions-of-chronoferra)
 
 ---
 
