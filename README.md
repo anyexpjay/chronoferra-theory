@@ -35,10 +35,10 @@
 The Chronoferra Theory explores whether energy density, spacetime geometry, higher-dimensional structure, and temporal traversal can be unified within one conceptual architecture. Its central mechanism is the **Chronoferra Crack**: a hypothesized region of non-metric void proposed to form under symmetrical, critical-density matter–antimatter annihilation. Within that hypothesized domain, conventional time ordering and three-dimensional spatial coordinates cease to apply; timelines and universes manifest as string-like threads; and a traveler could, in principle, select and re-enter a target thread at a chosen temporal coordinate.
 
 The consolidated 56-page manuscript (**Version 1.0, 30 December 2026**) reconstructs the author's conceptual drafts and audits every formulation against dimensional analysis and established physical theory:
-- Corrects a **factor-of-1,000 arithmetic discrepancy** in the original 20-gram annihilation example ($m_{\text{pair}} = 0.02\ \text{kg}$ yields $E_{\text{ann}} \approx 1.7975 \times 10^{15}\ \text{J}$, not $1.80 \times 10^{18}\ \text{J}$, which corresponds to $\approx 20.03\ \text{kg}$).
-- Demonstrates that the four appearances of the proposed **JAY parameter ($\mathcal{J}$)** carry distinct SI units ($\text{W}\cdot\text{m}^{-3}$, $\text{W}$, dimensionless $[1]$, and $\text{m}^{-2}$).
-- Audits the **Chronoferra Unified Equation (C.U.E.)** ($T_{\text{target}} = T_{\text{current}} - \Delta D \cdot \Delta T$) as a conditional algebraic identity under $m_{\text{pair}} = m_{\text{trav}}$.
-- Specifies covariant conservation ($\nabla_\mu(T^{\mu\nu}+S^{\mu\nu}) = 0$) and falsifiable null-model tests required to advance the proposal.
+- Corrects a **factor-of-1,000 arithmetic discrepancy** in the original 20-gram annihilation example (<i>m</i><sub>pair</sub> = 0.02 kg yields <i>E</i><sub>ann</sub> ≈ 1.7975 × 10<sup>15</sup> J, not 1.80 × 10<sup>18</sup> J, which corresponds to ≈ 20.03 kg).
+- Demonstrates that the four appearances of the proposed **JAY parameter (𝒥)** carry distinct SI units (W·m<sup>−3</sup>, W, dimensionless [1], and m<sup>−2</sup>).
+- Audits the **Chronoferra Unified Equation (C.U.E.)** (<i>T</i><sub>target</sub> = <i>T</i><sub>current</sub> − Δ<i>D</i> · Δ<i>T</i>) as a conditional algebraic identity under <i>m</i><sub>pair</sub> = <i>m</i><sub>trav</sub>.
+- Specifies covariant conservation (∇<sub>μ</sub>(<i>T</i><sup>μν</sup> + <i>S</i><sup>μν</sup>) = 0) and falsifiable null-model tests required to advance the proposal.
 
 ---
 
@@ -50,14 +50,14 @@ The consolidated 56-page manuscript (**Version 1.0, 30 December 2026**) reconstr
 <p align="center"><em>Conceptual Illustration — Not Experimental Data: Hypothesized Chronoferra Crack surrounded by navigable temporal threads (T1–T6).</em></p>
 
 ### 1. The Chronoferra Crack Mechanism
-Symmetrical matter ($m_m$) and antimatter ($m_a$) annihilation releases $E_{\text{ann}} = m_{\text{pair}}c^2$ into high-energy photons and pions. Chronoferra postulates that at sufficient volumetric power density ($\mathcal{J}_v$), this energy clears a stable non-metric Crack ($R_{\mu\nu}=0$, $T_{\mu\nu}=0$, $t=0$). The audit explicitly distinguishes four definitions of "void" (low-density chamber, GR Ricci-flat vacuum where $R_{\mu\nu\rho\sigma} \neq 0$, QFT zero-point vacuum fluctuations, and the hypothesized non-metric Crack).
+Symmetrical matter (<i>m</i><sub>m</sub>) and antimatter (<i>m</i><sub>a</sub>) annihilation releases <i>E</i><sub>ann</sub> = <i>m</i><sub>pair</sub><i>c</i>² into high-energy photons and pions. Chronoferra postulates that at sufficient volumetric power density (𝒥<sub>v</sub>), this energy clears a stable non-metric Crack (<i>R</i><sub>μν</sub> = 0, <i>T</i><sub>μν</sub> = 0, <i>t</i> = 0). The audit explicitly distinguishes four definitions of "void" (low-density chamber, GR Ricci-flat vacuum where <i>R</i><sub>μνρσ</sub> ≠ 0, QFT zero-point vacuum fluctuations, and the hypothesized non-metric Crack).
 
 <p align="center">
   <img src="assets/images/theory/chronoferra-crack.png" alt="Four-step mechanism of the Chronoferra Crack and separation of physical vacuum definitions" width="90%">
 </p>
 
 ### 2. Dimensional Architecture & Temporal Threads
-Within the hypothesized Crack, an observer transitions from 3D space and 4D relativistic spacetime into a conceptual 5D/6D frame ($\Delta D = 3$), perceiving individual timelines, branching continua, closed cosmological loops, wormhole bridges, and multiverse clusters as numbered threads (`T1`–`T8`).
+Within the hypothesized Crack, an observer transitions from 3D space and 4D relativistic spacetime into a conceptual 5D/6D frame (Δ<i>D</i> = 3), perceiving individual timelines, branching continua, closed cosmological loops, wormhole bridges, and multiverse clusters as numbered threads (`T1`–`T8`).
 
 <p align="center">
   <img src="assets/images/dimensional-architecture/dimensional-architecture.png" alt="Dimensional architecture contrasting 3D space, 4D GR spacetime, and hypothesized 5D/6D frame" width="48%">
@@ -82,13 +82,13 @@ Chronoferra reinterprets **black holes** as possible natural gateways into the C
 
 | Formulation | Expression | SI Units | Audited Status |
 | :--- | :--- | :--- | :--- |
-| **Mass–Energy Equivalence** | $E_{\text{ann}} = m_{\text{pair}} c^2$ | $\text{J}$ | Established physics; 20 g corrected to $1.7975 \times 10^{15}\ \text{J}$ |
-| **JAY I (Volumetric Power Density)** | $\mathcal{J}_v = E_a / (V \cdot \Delta t)$ | $\text{W}\cdot\text{m}^{-3}$ | Dimensionally coherent operational parameter |
-| **JAY II (Dimensional-Temporal)** | $\mathcal{J}_t = E / (\Delta D \cdot \Delta T)$ | $\text{W}$ | Dimensionally coherent if $\Delta D$ dimensionless; $5.99 \times 10^{14}\ \text{W}$ (20 g) |
-| **Void-Entry Budget** | $E_{\text{Crack}} = \mathcal{J} \cdot 2mc^2$ | $\text{J}$ | Coherent only if $\mathcal{J}$ dimensionless ($\varepsilon_C$) and $m = m_{\text{side}}$ |
-| **Dimensional Jump Threshold** | $E_{\text{available}} \ge \mathcal{J}_{\min}\Delta D \Delta T$ | $\text{J}$ | Requires independent calibration of $\mathcal{J}_{\min}$ |
-| **Chronoferra Unified Equation** | $T_{\text{target}} = T_{\text{current}} - \Delta D \cdot \Delta T$ | $\text{s}$ | Conditional algebraic identity under $m_{\text{trav}} = m_{\text{pair}}$ |
-| **Einstein Field Extension** | $G_{\mu\nu} + \Lambda g_{\mu\nu} + \mathcal{J}g_{\mu\nu} = \frac{8\pi G}{c^4}(T_{\mu\nu}+\Phi_{\mu\nu})$ | $\text{m}^{-2}$ | Requires $\mathcal{J}$ in $\text{m}^{-2}$, dynamics, and $\nabla_\mu(T^{\mu\nu}+S^{\mu\nu})=0$ |
+| **Mass–Energy Equivalence** | <code>E_ann = m_pair · c²</code> | J | Established physics; 20 g corrected to 1.7975 × 10¹⁵ J |
+| **JAY I (Volumetric Power Density)** | <code>𝒥_v = E_a / (V · Δt)</code> | W·m⁻³ | Dimensionally coherent operational parameter |
+| **JAY II (Dimensional-Temporal)** | <code>𝒥_t = E / (ΔD · ΔT)</code> | W | Dimensionally coherent if ΔD dimensionless; 5.99 × 10¹⁴ W (20 g) |
+| **Void-Entry Budget** | <code>E_Crack = 𝒥 · 2mc²</code> | J | Coherent only if 𝒥 dimensionless (ε_C) and m = m_side |
+| **Dimensional Jump Threshold** | <code>E_available ≥ 𝒥_min · ΔD · ΔT</code> | J | Requires independent calibration of 𝒥_min |
+| **Chronoferra Unified Equation** | <code>T_target = T_current − ΔD · ΔT</code> | s | Conditional algebraic identity under m_trav = m_pair |
+| **Einstein Field Extension** | <code>G_μν + Λg_μν + 𝒥g_μν = (8πG/c⁴)(T_μν + Φ_μν)</code> | m⁻² | Requires 𝒥 in m⁻², dynamics, and ∇_μ(T^μν + S^μν) = 0 |
 
 <p align="center">
   <img src="assets/figures/energy-mass/annihilation-energy-mass.png" alt="Log-log curve of ideal annihilation energy vs combined mass" width="48%">
@@ -169,7 +169,7 @@ chronoferra-theory/
 ## Key References
 
 1. **CERN.** *Antimatter* — annihilation products & annual production estimates ([home.cern/science/physics/antimatter](https://home.cern/science/physics/antimatter/)).
-2. **NIST.** *SP 330 Section 2* — exact SI speed of light $c = 299{,}792{,}458\ \text{m/s}$ ([nist.gov](https://www.nist.gov/pml/special-publication-330/sp-330-section-2)).
+2. **NIST.** *SP 330 Section 2* — exact SI speed of light <i>c</i> = 299,792,458 m/s ([nist.gov](https://www.nist.gov/pml/special-publication-330/sp-330-section-2)).
 3. **NIST / JILA (2022).** *Atomic Clocks Measure Einstein's General Relativity at Millimeter Scale* ([nist.gov](https://www.nist.gov/news-events/news/2022/02/jila-atomic-clocks-measure-einsteins-general-relativity-millimeter-scale)).
 4. **Morris, Thorne &amp; Yurtsever (1988).** *Wormholes, time machines, and the weak energy condition.* Phys. Rev. Lett. 61, 1446 ([doi:10.1103/PhysRevLett.61.1446](https://doi.org/10.1103/PhysRevLett.61.1446)).
 5. **NASA Science.** *Anatomy of a Black Hole* ([science.nasa.gov](https://science.nasa.gov/universe/black-holes/anatomy/)) &amp; *Big Bang and the Evolution of the Universe* ([science.nasa.gov](https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/)).
