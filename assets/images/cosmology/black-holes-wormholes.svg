@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  
+  <defs>
+    <radialGradient id="voidCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#010205"/>
+      <stop offset="55%" stop-color="#050812"/>
+      <stop offset="82%" stop-color="#0E172A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E5C158" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B8860B"/>
+      <stop offset="50%" stop-color="#F6E08D"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+    <linearGradient id="blueStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <pattern id="coordGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+    <pattern id="fineGrid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#172033" stroke-width="0.4" stroke-opacity="0.4"/>
+    </pattern>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E5C158"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrowCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F87171"/>
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94A3B8"/>
+    </marker>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="760" fill="#070B14"/>
+  <rect width="1200" height="760" fill="url(#coordGrid)"/>
+  <text x="600" y="44" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="25" font-weight="700">Black Holes &amp; Wormholes: General Relativity vs. Chronoferra Proposals</text>
+  <text x="600" y="70" text-anchor="middle" fill="#E5C158" font-family="ui-monospace, monospace" font-size="12.5">SEPARATING ASTROPHYSICAL / MATHEMATICAL SOLUTIONS FROM CHRONOFERRA GATEWAY &amp; BRIDGE CONJECTURES</text>
+
+  <!-- Left Card: Black Holes -->
+  <rect x="44" y="98" width="540" height="626" rx="14" fill="#0D1526" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="74" y="136" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">CASE A · RELATIVISTIC COLLAPSE OBJECT</text>
+  <text x="74" y="166" fill="#F8FAFC" font-family="Georgia, serif" font-size="22" font-weight="700">Black Holes as Proposed Gateways</text>
+  <!-- Black Hole schematic -->
+  <ellipse cx="314" cy="290" rx="190" ry="62" fill="none" stroke="#E5C158" stroke-width="1.8" stroke-opacity="0.65"/>
+  <ellipse cx="314" cy="290" rx="145" ry="44" fill="none" stroke="#38BDF8" stroke-width="1.4" stroke-opacity="0.5"/>
+  <circle cx="314" cy="290" r="68" fill="#010205" stroke="#38BDF8" stroke-width="2.2"/>
+  <circle cx="314" cy="290" r="46" fill="none" stroke="#E5C158" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <text x="314" y="286" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="12" font-weight="700">EVENT HORIZON</text>
+  <text x="314" y="305" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace, monospace" font-size="11">r_s = 2GM/c²</text>
+  <line x1="150" y1="242" x2="236" y2="270" stroke="#34D399" stroke-width="2" marker-end="url(#arrowEmerald)"/>
+  <text x="115" y="232" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="11">Infalling trajectory</text>
+
+  <rect x="74" y="390" width="480" height="140" rx="10" fill="#070B14" stroke="#34D399" stroke-opacity="0.6"/>
+  <text x="94" y="418" fill="#34D399" font-family="ui-monospace, monospace" font-size="12" font-weight="700">ESTABLISHED PHYSICS (NASA / GR [3, 12])</text>
+  <text x="94" y="444" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13.5">• One-way causal boundary: signals and light cannot escape outward.</text>
+  <text x="94" y="468" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13.5">• Exterior Schwarzschild geometry is Ricci-flat (R_μν=0) yet curved.</text>
+  <text x="94" y="492" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13.5">• Extreme tidal forces and unresolved quantum-gravity interior.</text>
+
+  <rect x="74" y="546" width="480" height="150" rx="10" fill="#070B14" stroke="#E5C158" stroke-opacity="0.65"/>
+  <text x="94" y="574" fill="#E5C158" font-family="ui-monospace, monospace" font-size="12" font-weight="700">CHRONOFERRA PROPOSAL &amp; OPEN GAPS (SEC. 13, 30)</text>
+  <text x="94" y="600" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13.5">• Proposes black holes act as natural Cracks stripping informational</text>
+  <text x="106" y="620" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13.5">identity and opening into higher-dimensional void space.</text>
+  <text x="94" y="648" fill="#F87171" font-family="ui-sans-serif, sans-serif" font-size="13">• Unverified: no field-equation continuation, no craft survival model,</text>
+  <text x="106" y="668" fill="#F87171" font-family="ui-sans-serif, sans-serif" font-size="13">and no observational signature distinguishing gateway vs. standard BH.</text>
+
+  <!-- Right Card: Wormholes -->
+  <rect x="616" y="98" width="540" height="626" rx="14" fill="#0D1526" stroke="#E5C158" stroke-width="1.6"/>
+  <text x="646" y="136" fill="#E5C158" font-family="ui-monospace, monospace" font-size="12" font-weight="700">CASE B · TOPOLOGICAL THROAT GEOMETRY</text>
+  <text x="646" y="166" fill="#F8FAFC" font-family="Georgia, serif" font-size="22" font-weight="700">Wormholes as Thread Connectors</text>
+  <!-- Wormhole Throat Schematic connecting Thread A and Thread B -->
+  <path d="M 670 230 L 1100 230" stroke="#E5C158" stroke-width="2.5"/>
+  <path d="M 670 348 L 1100 348" stroke="#38BDF8" stroke-width="2.5"/>
+  <text x="720" y="216" fill="#E5C158" font-family="ui-monospace, monospace" font-size="12" font-weight="700">THREAD A</text>
+  <text x="720" y="368" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">THREAD B</text>
+  <!-- Throat funnel -->
+  <path d="M 835 230 C 865 265, 865 313, 835 348" fill="none" stroke="#A78BFA" stroke-width="2.4"/>
+  <path d="M 940 230 C 910 265, 910 313, 940 348" fill="none" stroke="#A78BFA" stroke-width="2.4"/>
+  <ellipse cx="887.5" cy="289" rx="28" ry="10" fill="none" stroke="#FDE68A" stroke-width="1.8" stroke-dasharray="4 3"/>
+  <line x1="887.5" y1="242" x2="887.5" y2="334" stroke="#A78BFA" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arrowGold)"/>
+  <text x="954" y="294" fill="#DDD6FE" font-family="ui-monospace, monospace" font-size="11.5">Hypothesized Throat</text>
+
+  <rect x="646" y="390" width="480" height="140" rx="10" fill="#070B14" stroke="#34D399" stroke-opacity="0.6"/>
+  <text x="666" y="418" fill="#34D399" font-family="ui-monospace, monospace" font-size="12" font-weight="700">ESTABLISHED GR LITERATURE (MORRIS-THORNE-YURTSEVER 1988 [4])</text>
+  <text x="666" y="444" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13.5">• Theoretical throat metric solutions connecting separated regions.</text>
+  <text x="666" y="468" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13.5">• Traversability requires Weak Energy Condition violation (exotic stress).</text>
+  <text x="666" y="492" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13.5">• No astrophysical traversable wormhole has ever been observed.</text>
+
+  <rect x="646" y="546" width="480" height="150" rx="10" fill="#070B14" stroke="#E5C158" stroke-opacity="0.65"/>
+  <text x="666" y="574" fill="#E5C158" font-family="ui-monospace, monospace" font-size="12" font-weight="700">CHRONOFERRA PROPOSAL &amp; OPEN GAPS (SEC. 14, 30)</text>
+  <text x="666" y="600" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13.5">• Reinterprets wormholes as natural thread-jumpers or topological</text>
+  <text x="678" y="620" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13.5">bridges linking separate spacetime threads without Crack entry.</text>
+  <text x="666" y="648" fill="#F87171" font-family="ui-sans-serif, sans-serif" font-size="13">• Double conjecture: layers inter-thread bridging onto an unconfirmed</text>
+  <text x="678" y="668" fill="#F87171" font-family="ui-sans-serif, sans-serif" font-size="13">geometry without specifying throat stability, causality, or lensing.</text>
+</svg>

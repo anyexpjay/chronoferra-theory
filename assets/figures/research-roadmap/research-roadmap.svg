@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720">
+  
+  <defs>
+    <radialGradient id="voidCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#010205"/>
+      <stop offset="55%" stop-color="#050812"/>
+      <stop offset="82%" stop-color="#0E172A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E5C158" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B8860B"/>
+      <stop offset="50%" stop-color="#F6E08D"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+    <linearGradient id="blueStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <pattern id="coordGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+    <pattern id="fineGrid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#172033" stroke-width="0.4" stroke-opacity="0.4"/>
+    </pattern>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E5C158"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrowCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F87171"/>
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94A3B8"/>
+    </marker>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="720" fill="#070B14"/>
+  <rect width="1200" height="720" fill="url(#coordGrid)"/>
+  <text x="600" y="44" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="25" font-weight="700">Chronoferra Six-Stage Falsifiable Research Programme &amp; Simulator Design</text>
+  <text x="600" y="70" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="12.5">METHODOLOGICAL ROADMAP FROM SPECULATIVE ARCHITECTURE TO TESTABLE &amp; FALSIFIABLE PREDICTIONS (SECTIONS 37–40)</text>
+  
+        <rect x="46" y="104" width="352" height="142" rx="12" fill="#0D1526" stroke="#38BDF8" stroke-width="1.6"/>
+        <text x="66" y="138" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="14" font-weight="700">1. Formal Specification</text>
+        <text x="66" y="172" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13">Fix units of 𝒥, separate m_pair</text>
+        <text x="66" y="194" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13">vs. m_trav, define ΔD & ΔT operationally.</text>
+        <line x1="401" y1="175" x2="420" y2="175" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowMuted)"/>
+        <rect x="424" y="104" width="352" height="142" rx="12" fill="#0D1526" stroke="#60A5FA" stroke-width="1.6"/>
+        <text x="444" y="138" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="14" font-weight="700">2. Mathematical Closure</text>
+        <text x="444" y="172" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13">Choose 4D tensor S_μν or</text>
+        <text x="444" y="194" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13">D-dim metric; derive action; obey ∇_μ(T^μν+S^μν)=0.</text>
+        <line x1="779" y1="175" x2="798" y2="175" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowMuted)"/>
+        <rect x="802" y="104" width="352" height="142" rx="12" fill="#0D1526" stroke="#E5C158" stroke-width="1.6"/>
+        <text x="822" y="138" fill="#E5C158" font-family="ui-monospace, monospace" font-size="14" font-weight="700">3. Modular Simulation</text>
+        <text x="822" y="172" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13">Build Modules A–E (bookkeeping, transport,</text>
+        <text x="822" y="194" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13">S_μν, solver, threads) with Null-Model baseline.</text>
+        
+        <rect x="46" y="276" width="352" height="142" rx="12" fill="#0D1526" stroke="#A78BFA" stroke-width="1.6"/>
+        <text x="66" y="310" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="14" font-weight="700">4. Observable Predictions</text>
+        <text x="66" y="344" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13">Derive effects not absorbed into Λ</text>
+        <text x="66" y="366" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13">(clock shift Δf/f, lensing, or CMB signature).</text>
+        <line x1="401" y1="347" x2="420" y2="347" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowMuted)"/>
+        <rect x="424" y="276" width="352" height="142" rx="12" fill="#0D1526" stroke="#34D399" stroke-width="1.6"/>
+        <text x="444" y="310" fill="#34D399" font-family="ui-monospace, monospace" font-size="14" font-weight="700">5. Independent Review</text>
+        <text x="444" y="344" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13">Seek GR/QFT/cosmology review & independent</text>
+        <text x="444" y="366" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13">replication; safe facility oversight if viable.</text>
+        <line x1="779" y1="347" x2="798" y2="347" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrowMuted)"/>
+        <rect x="802" y="276" width="352" height="142" rx="12" fill="#0D1526" stroke="#F87171" stroke-width="1.6"/>
+        <text x="822" y="310" fill="#F87171" font-family="ui-monospace, monospace" font-size="14" font-weight="700">6. Revision or Rejection</text>
+        <text x="822" y="344" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13">Update or reject mechanisms excluded</text>
+        <text x="822" y="366" fill="#CBD5E1" font-family="ui-sans-serif, sans-serif" font-size="13">by null data; preserve version history.</text>
+        <path d="M 978 246 L 978 262 L 222 262 L 222 272" fill="none" stroke="#94A3B8" stroke-width="1.8" stroke-dasharray="4 4" marker-end="url(#arrowMuted)"/>
+
+  <!-- Bottom Modular Simulator Architecture -->
+  <rect x="46" y="448" width="1108" height="236" rx="14" fill="#0B1325" stroke="#334155" stroke-width="1.5"/>
+  <text x="72" y="482" fill="#E5C158" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700">MODULAR COMPUTATIONAL VALIDATION PLAN (SECTION 37) — NULL-MODEL CONTROL MANDATORY</text>
+  <rect x="72" y="504" width="196" height="96" rx="8" fill="#070B14" stroke="#38BDF8"/><text x="170" y="532" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700">Module A</text><text x="170" y="556" text-anchor="middle" fill="#CBD5E1" font-size="12">Mass-Energy</text><text x="170" y="576" text-anchor="middle" fill="#94A3B8" font-size="11.5">Bookkeeping (E=mc²)</text>
+  <rect x="286" y="504" width="196" height="96" rx="8" fill="#070B14" stroke="#38BDF8"/><text x="384" y="532" text-anchor="middle" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700">Module B</text><text x="384" y="556" text-anchor="middle" fill="#CBD5E1" font-size="12">Product Transport</text><text x="384" y="576" text-anchor="middle" fill="#94A3B8" font-size="11.5">Deposited vs. escaping</text>
+  <rect x="500" y="504" width="196" height="96" rx="8" fill="#070B14" stroke="#E5C158"/><text x="598" y="532" text-anchor="middle" fill="#E5C158" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700">Module C</text><text x="598" y="556" text-anchor="middle" fill="#CBD5E1" font-size="12">Source Tensor S_μν</text><text x="598" y="576" text-anchor="middle" fill="#94A3B8" font-size="11.5">Pressure &amp; stress terms</text>
+  <rect x="714" y="504" width="196" height="96" rx="8" fill="#070B14" stroke="#A78BFA"/><text x="812" y="532" text-anchor="middle" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700">Module D</text><text x="812" y="556" text-anchor="middle" fill="#CBD5E1" font-size="12">Metric Solver</text><text x="812" y="576" text-anchor="middle" fill="#94A3B8" font-size="11.5">ε_C→0 recovers GR</text>
+  <rect x="928" y="504" width="196" height="96" rx="8" fill="#070B14" stroke="#34D399"/><text x="1026" y="532" text-anchor="middle" fill="#34D399" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700">Module E</text><text x="1026" y="556" text-anchor="middle" fill="#CBD5E1" font-size="12">Thread Mapping</text><text x="1026" y="576" text-anchor="middle" fill="#94A3B8" font-size="11.5">State graphs → observables</text>
+
+  <text x="72" y="636" fill="#FCA5A5" font-family="ui-monospace, monospace" font-size="12.5" font-weight="700">FALSIFICATION RULE:</text>
+  <text x="235" y="636" fill="#F1F5F9" font-size="13">Every Chronoferra run must be compared against an identical Null-Model run (standard particle/GR physics, no Crack).</text>
+  <text x="72" y="660" fill="#94A3B8" font-size="12.5">If no distinct observable (clock shift, radiation spectrum, lensing, or GW signature) survives convergence &amp; resolution checks, revise or reject.</text>
+</svg>

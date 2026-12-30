@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700">
+  
+  <defs>
+    <radialGradient id="voidCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#010205"/>
+      <stop offset="55%" stop-color="#050812"/>
+      <stop offset="82%" stop-color="#0E172A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E5C158" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B8860B"/>
+      <stop offset="50%" stop-color="#F6E08D"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+    <linearGradient id="blueStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <pattern id="coordGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+    <pattern id="fineGrid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#172033" stroke-width="0.4" stroke-opacity="0.4"/>
+    </pattern>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E5C158"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrowCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F87171"/>
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94A3B8"/>
+    </marker>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="700" fill="#070B14"/>
+  <rect width="1200" height="700" fill="url(#coordGrid)"/>
+  <text x="600" y="44" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="25" font-weight="700">Chronoferra Unified Equation (C.U.E.): Algebraic Derivation &amp; Physical Audit</text>
+  <text x="600" y="70" text-anchor="middle" fill="#E5C158" font-family="ui-monospace, monospace" font-size="12.5">PROPOSED CONJECTURAL RELATION — CONDITIONAL ALGEBRAIC IDENTITY, NOT DERIVED FROM GENERAL RELATIVITY</text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="102" width="330" height="156" rx="12" fill="#0D1526" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="64" y="132" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="12" font-weight="700">STEP 1 · STARTING EXPRESSION</text>
+  <text x="209" y="176" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="15.5" font-weight="700">T_target = T_current − E_void / 𝒥</text>
+  <text x="64" y="216" fill="#CBD5E1" font-size="13">Assumes void energy E_void divided by</text>
+  <text x="64" y="236" fill="#CBD5E1" font-size="13">dimensional-temporal 𝒥 shifts time [s].</text>
+
+  <line x1="378" y1="180" x2="424" y2="180" stroke="#38BDF8" stroke-width="2.2" marker-end="url(#arrowBlue)"/>
+
+  <!-- Step 2 -->
+  <rect x="428" y="102" width="344" height="156" rx="12" fill="#0D1526" stroke="#E5C158" stroke-width="1.6"/>
+  <text x="448" y="132" fill="#E5C158" font-family="ui-monospace, monospace" font-size="12" font-weight="700">STEP 2 · RESTRICTIVE SUBSTITUTION</text>
+  <text x="600" y="170" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="14" font-weight="700">E_void ← m c²  &amp;  𝒥 ← E / (ΔD · ΔT)</text>
+  <text x="600" y="198" text-anchor="middle" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="13.2">T_target = T_current − (mc² · ΔD · ΔT) / E</text>
+  <text x="448" y="238" fill="#F87171" font-size="12.5">Requires m_trav = m_pair (conflated in drafts).</text>
+
+  <line x1="776" y1="180" x2="822" y2="180" stroke="#E5C158" stroke-width="2.2" marker-end="url(#arrowGold)"/>
+
+  <!-- Step 3 -->
+  <rect x="826" y="102" width="330" height="156" rx="12" fill="#0D1526" stroke="#34D399" stroke-width="1.8"/>
+  <text x="846" y="132" fill="#34D399" font-family="ui-monospace, monospace" font-size="12" font-weight="700">STEP 3 · CONDITIONAL REDUCTION</text>
+  <text x="991" y="176" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="16" font-weight="700">T_target = T_current − ΔD · ΔT</text>
+  <text x="846" y="216" fill="#CBD5E1" font-size="13">If E = mc² for the identical mass, E and mc²</text>
+  <text x="846" y="236" fill="#CBD5E1" font-size="13">cancel identically (e.g. ΔD=3, ΔT=1s → −3s).</text>
+
+  <!-- Audit Breakdown Cards -->
+  <rect x="44" y="290" width="540" height="370" rx="14" fill="#0B1325" stroke="#F87171" stroke-width="1.6"/>
+  <text x="72" y="328" fill="#F87171" font-family="ui-monospace, monospace" font-size="13" font-weight="700">MATHEMATICAL AUDIT: WHAT THE CANCELLATION SHOWS (SEC. 22–23)</text>
+  <text x="72" y="366" fill="#F8FAFC" font-size="14.5" font-weight="700">1. Algebraic Tautology via Definition Reuse</text>
+  <text x="72" y="390" fill="#CBD5E1" font-size="13">Because 𝒥 was originally defined as E/(ΔD·ΔT), substituting 𝒥 back into</text>
+  <text x="72" y="410" fill="#CBD5E1" font-size="13">E/𝒥 necessarily recovers ΔD·ΔT. This is arithmetic identity, not a physical law.</text>
+
+  <text x="72" y="452" fill="#F8FAFC" font-size="14.5" font-weight="700">2. Mass-Symbol Conflation (m_pair vs. m_trav)</text>
+  <text x="72" y="476" fill="#CBD5E1" font-size="13">Annihilation rest mass m_pair (e.g., 0.02 kg) and traveler rest mass m_trav</text>
+  <text x="72" y="496" fill="#CBD5E1" font-size="13">(e.g., 70 kg) are distinct quantities. When m_trav ≠ m_pair, mc²/E ≠ 1:</text>
+  <rect x="72" y="514" width="484" height="44" rx="8" fill="#070B14" stroke="#334155"/>
+  <text x="314" y="542" text-anchor="middle" fill="#FCA5A5" font-family="ui-monospace, monospace" font-size="14" font-weight="700">T_target = T_current − (m_trav c² / E_ann) · ΔD · ΔT</text>
+
+  <text x="72" y="592" fill="#F8FAFC" font-size="14.5" font-weight="700">3. "Unified" Nomenclature Clarification</text>
+  <text x="72" y="616" fill="#CBD5E1" font-size="13">Algebraically combining E = mc² and 𝒥 does not unify gravity and quantum fields;</text>
+  <text x="72" y="636" fill="#CBD5E1" font-size="13">true unification requires a field action reducing to GR &amp; QFT in standard limits.</text>
+
+  <!-- Right Panel: Four Missing Physical Requirements -->
+  <rect x="616" y="290" width="540" height="370" rx="14" fill="#0B1325" stroke="#E5C158" stroke-width="1.6"/>
+  <text x="644" y="328" fill="#E5C158" font-family="ui-monospace, monospace" font-size="13" font-weight="700">FOUR REQUIREMENTS FOR A PREDICTIVE TRAVERSAL LAW</text>
+
+  <rect x="644" y="352" width="484" height="62" rx="8" fill="#070B14" stroke="#1E293B"/>
+  <text x="662" y="376" fill="#38BDF8" font-size="13.5" font-weight="700">A. Destination Thread Coordinate T_thread</text>
+  <text x="662" y="398" fill="#94A3B8" font-size="12.5">Define a covariant time parameter along the target spacetime manifold.</text>
+
+  <rect x="644" y="426" width="484" height="62" rx="8" fill="#070B14" stroke="#1E293B"/>
+  <text x="662" y="450" fill="#E5C158" font-size="13.5" font-weight="700">B. Crack-to-Manifold Transition Map</text>
+  <text x="662" y="472" fill="#94A3B8" font-size="12.5">Specify the mathematical boundary map from non-metric void to 4D metric.</text>
+
+  <rect x="644" y="500" width="484" height="62" rx="8" fill="#070B14" stroke="#1E293B"/>
+  <text x="662" y="524" fill="#A78BFA" font-size="13.5" font-weight="700">C. Causal Orientation &amp; Sign Rule</text>
+  <text x="662" y="546" fill="#94A3B8" font-size="12.5">Derive why subtraction (−ΔD·ΔT) yields past access rather than a sign choice.</text>
+
+  <rect x="644" y="574" width="484" height="62" rx="8" fill="#070B14" stroke="#1E293B"/>
+  <text x="662" y="598" fill="#34D399" font-size="13.5" font-weight="700">D. Re-Entry Conservation &amp; Causality</text>
+  <text x="662" y="620" fill="#94A3B8" font-size="12.5">Account for stress-energy exchange Q^ν and closed-timelike-curve constraints.</text>
+</svg>

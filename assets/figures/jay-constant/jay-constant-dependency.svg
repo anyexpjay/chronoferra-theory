@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  
+  <defs>
+    <radialGradient id="voidCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#010205"/>
+      <stop offset="55%" stop-color="#050812"/>
+      <stop offset="82%" stop-color="#0E172A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E5C158" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B8860B"/>
+      <stop offset="50%" stop-color="#F6E08D"/>
+      <stop offset="100%" stop-color="#D4AF37"/>
+    </linearGradient>
+    <linearGradient id="blueStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <pattern id="coordGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+    <pattern id="fineGrid" width="10" height="10" patternUnits="userSpaceOnUse">
+      <path d="M 10 0 L 0 0 0 10" fill="none" stroke="#172033" stroke-width="0.4" stroke-opacity="0.4"/>
+    </pattern>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#E5C158"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrowCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#F87171"/>
+    </marker>
+    <marker id="arrowMuted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94A3B8"/>
+    </marker>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="760" fill="#070B14"/>
+  <rect width="1200" height="760" fill="url(#coordGrid)"/>
+  <text x="600" y="44" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="25" font-weight="700">Mathematical Audit: Unit Structure of the Proposed JAY Formulations</text>
+  <text x="600" y="70" text-anchor="middle" fill="#E5C158" font-family="ui-monospace, monospace" font-size="12.5">WHY FOUR SOURCE FORMULATIONS CANNOT SHARE ONE SYMBOL WITHOUT EXPLICIT CONVERSION CONSTANTS (SECTIONS 17–29)</text>
+
+  <!-- 4 Source Formulation Boxes across top -->
+  <rect x="44" y="100" width="260" height="218" rx="11" fill="#0D1526" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="62" y="128" fill="#38BDF8" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">I. VOLUMETRIC POWER DENSITY</text>
+  <text x="174" y="168" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="17" font-weight="700">𝒥_v = E_a / (V · Δt)</text>
+  <rect x="74" y="186" width="200" height="28" rx="6" fill="#070B14" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="174" y="205" text-anchor="middle" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="12.5">SI Units: W·m⁻³ (J·m⁻³·s⁻¹)</text>
+  <text x="62" y="238" fill="#CBD5E1" font-size="12.5">• Geometry- &amp; duration-dependent</text>
+  <text x="62" y="258" fill="#CBD5E1" font-size="12.5">• Operational energy-delivery rate</text>
+  <text x="62" y="278" fill="#94A3B8" font-size="12">• Audit: better written P_V or q̇_V</text>
+  <text x="62" y="298" fill="#94A3B8" font-size="12">• Does not prove non-metricity</text>
+
+  <rect x="328" y="100" width="260" height="218" rx="11" fill="#0D1526" stroke="#E5C158" stroke-width="1.6"/>
+  <text x="346" y="128" fill="#E5C158" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">II. DIMENSIONAL-TEMPORAL</text>
+  <text x="458" y="168" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="16" font-weight="700">𝒥_t = E / (ΔD · ΔT)</text>
+  <rect x="346" y="186" width="224" height="28" rx="6" fill="#070B14" stroke="#E5C158" stroke-opacity="0.5"/>
+  <text x="458" y="204" text-anchor="middle" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="11">SI Units: W (if ΔD dimless)</text>
+  <text x="346" y="238" fill="#CBD5E1" font-size="12.5">• 20 g audited: 5.99 × 10¹⁴ W</text>
+  <text x="346" y="258" fill="#CBD5E1" font-size="12.5">• Drives C.U.E. &amp; threshold E≥𝒥ΔDΔT</text>
+  <text x="346" y="278" fill="#FBBF24" font-size="12">• ΔD lacks operational metric def.</text>
+  <text x="346" y="298" fill="#FBBF24" font-size="12">• ΔT [s] assumes external clock</text>
+
+  <rect x="612" y="100" width="260" height="218" rx="11" fill="#0D1526" stroke="#A78BFA" stroke-width="1.6"/>
+  <text x="630" y="128" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">III. VOID-ENTRY EQUATION</text>
+  <text x="742" y="168" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="17" font-weight="700">E_Crack = 𝒥 · 2mc²</text>
+  <rect x="642" y="186" width="200" height="28" rx="6" fill="#070B14" stroke="#A78BFA" stroke-opacity="0.5"/>
+  <text x="742" y="205" text-anchor="middle" fill="#DDD6FE" font-family="ui-monospace, monospace" font-size="12.5">SI Units: Dimensionless [1]</text>
+  <text x="630" y="238" fill="#CBD5E1" font-size="12.5">• Valid ONLY if 𝒥 is unitless</text>
+  <text x="630" y="258" fill="#CBD5E1" font-size="12.5">• Requires m = one-side mass</text>
+  <text x="630" y="278" fill="#F87171" font-size="12">• Incompatible with 𝒥_v or 𝒥_t</text>
+  <text x="630" y="298" fill="#94A3B8" font-size="12">• Acts as coupling efficiency ε_C</text>
+
+  <rect x="896" y="100" width="260" height="218" rx="11" fill="#0D1526" stroke="#F87171" stroke-width="1.6"/>
+  <text x="914" y="128" fill="#F87171" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">IV. TENSOR-FIELD EXTENSION</text>
+  <text x="1026" y="168" text-anchor="middle" fill="#F8FAFC" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700">G_μν + Λg_μν + 𝒥g_μν = ...</text>
+  <rect x="926" y="186" width="200" height="28" rx="6" fill="#070B14" stroke="#F87171" stroke-opacity="0.5"/>
+  <text x="1026" y="205" text-anchor="middle" fill="#FCA5A5" font-family="ui-monospace, monospace" font-size="12.5">SI Units: m⁻² (like Λ)</text>
+  <text x="914" y="238" fill="#CBD5E1" font-size="12.5">• Constant 𝒥 merely shifts Λ</text>
+  <text x="914" y="258" fill="#CBD5E1" font-size="12.5">• Needs spacetime dynamics</text>
+  <text x="914" y="278" fill="#F87171" font-size="12">• Alternative ρ_C = 𝒥_t ΔDΔT/V = E/V</text>
+  <text x="914" y="298" fill="#94A3B8" font-size="12">• Must obey ∇_μ(T^μν + S^μν)=0</text>
+
+  <!-- Convergence Arrows into Audit Diagnosis -->
+  <line x1="174" y1="318" x2="450" y2="395" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <line x1="458" y1="318" x2="520" y2="395" stroke="#E5C158" stroke-width="2" marker-end="url(#arrowGold)"/>
+  <line x1="742" y1="318" x2="680" y2="395" stroke="#A78BFA" stroke-width="2" marker-end="url(#arrowMuted)"/>
+  <line x1="1026" y1="318" x2="750" y2="395" stroke="#F87171" stroke-width="2" marker-end="url(#arrowCoral)"/>
+
+  <!-- Middle Box: Audit Finding -->
+  <rect x="190" y="398" width="820" height="92" rx="12" fill="#111A2E" stroke="#E5C158" stroke-width="1.8"/>
+  <text x="600" y="428" text-anchor="middle" fill="#E5C158" font-family="ui-monospace, monospace" font-size="13.5" font-weight="700">AUDIT FINDING: FOUR DISTINCT PHYSICAL DIMENSIONS [W·m⁻³, W, 1, m⁻²]</text>
+  <text x="600" y="454" text-anchor="middle" fill="#F1F5F9" font-size="13.5">The symbol 𝒥 is overloaded across source drafts. Until one invariant definition &amp; calibration protocol are fixed,</text>
+  <text x="600" y="474" text-anchor="middle" fill="#94A3B8" font-size="13">the JAY parameter is a phenomenological family rather than an experimentally verified constant of nature.</text>
+
+  <line x1="600" y1="490" x2="600" y2="532" stroke="#34D399" stroke-width="2.4" marker-end="url(#arrowEmerald)"/>
+
+  <!-- Bottom Box: Refactored Research Parameterization (Section 29) -->
+  <rect x="64" y="538" width="1072" height="184" rx="14" fill="#0B1325" stroke="#34D399" stroke-width="1.8"/>
+  <text x="92" y="570" fill="#34D399" font-family="ui-monospace, monospace" font-size="13" font-weight="700">CLEANER MATHEMATICAL RESEARCH PARAMETERIZATION RECOMMENDED IN AUDIT (SECTION 29)</text>
+
+  <rect x="92" y="590" width="315" height="106" rx="9" fill="#070B14" stroke="#334155"/>
+  <text x="110" y="616" fill="#7DD3FC" font-family="ui-monospace, monospace" font-size="13" font-weight="700">1. Power Delivery: P_V [W·m⁻³]</text>
+  <text x="110" y="640" fill="#CBD5E1" font-size="12.5">P_V = E_dep / (V · Δt)</text>
+  <text x="110" y="662" fill="#94A3B8" font-size="12">Separates deposited energy inside V</text>
+  <text x="110" y="680" fill="#94A3B8" font-size="12">from escaping radiation products.</text>
+
+  <rect x="442" y="590" width="315" height="106" rx="9" fill="#070B14" stroke="#334155"/>
+  <text x="460" y="616" fill="#DDD6FE" font-family="ui-monospace, monospace" font-size="13" font-weight="700">2. Coupling Fraction: ε_C [1]</text>
+  <text x="460" y="640" fill="#CBD5E1" font-size="12.5">ρ_C(t,x) = F[ P_V(t,x), ε_C, state ]</text>
+  <text x="460" y="662" fill="#94A3B8" font-size="12">Dimensionless coupling describing what</text>
+  <text x="460" y="680" fill="#94A3B8" font-size="12">fraction enters new degree of freedom.</text>
+
+  <rect x="792" y="590" width="315" height="106" rx="9" fill="#070B14" stroke="#334155"/>
+  <text x="810" y="616" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="13" font-weight="700">3. Conserved Tensor: S_μν [Pa]</text>
+  <text x="810" y="640" fill="#CBD5E1" font-size="12.5">G_μν + Λg_μν = (8πG/c⁴)(T_μν + S_μν)</text>
+  <text x="810" y="662" fill="#94A3B8" font-size="12">Enforces contracted Bianchi closure:</text>
+  <text x="810" y="680" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="11.5">∇_μ T^μν = Q^ν ,  ∇_μ S^μν = −Q^ν</text>
+</svg>

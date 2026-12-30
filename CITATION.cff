@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you reference this theoretical framework or research manuscript, please cite it using the metadata below."
+type: report
+title: "The Chronoferra Theory: A Critical Research Framework for Void Mechanics, Dimensional Structure, and Temporal Traversal"
+abstract: "An independent speculative theoretical framework authored by Jayansh Jaiminee exploring controlled matter-antimatter annihilation, the hypothesized non-metric Chronoferra Crack, higher-dimensional temporal threads, cosmological interpretations of black holes, wormholes, and the Big Bang, the proposed JAY parameter, extensions to Einstein's field equations, and the Chronoferra Unified Equation (C.U.E.), accompanied by a mathematical audit and falsifiable research roadmap."
+authors:
+  - family-names: Jaiminee
+    given-names: Jayansh
+    affiliation: "Poornima Institute of Engineering & Technology, Jaipur, Rajasthan, India"
+version: "1.0.0"
+date-released: "2026-12-30"
+url: "https://anyexpjay.github.io/chronoferra-theory/"
+repository-code: "https://github.com/anyexpjay/chronoferra-theory"
+keywords:
+  - chronoferra-theory
+  - theoretical-physics
+  - speculative-physics
+  - cosmology
+  - spacetime
+  - dimensional-physics
+  - antimatter
+  - general-relativity
+  - jay-constant
+  - chronoferra-unified-equation
+references:
+  - type: article
+    authors:
+      - family-names: Morris
+        given-names: Michael S.
+      - family-names: Thorne
+        given-names: Kip S.
+      - family-names: Yurtsever
+        given-names: Ulvi
+    title: "Wormholes, time machines, and the weak energy condition"
+    journal: "Physical Review Letters"
+    volume: 61
+    start: 1446
+    year: 1988
+    doi: "10.1103/PhysRevLett.61.1446"
+  - type: generic
+    authors:
+      - family-names: Choquet-Bruhat
+        given-names: Yvonne
+    title: "The Einstein equations"
+    collection-title: "Introduction to General Relativity, Black Holes, and Cosmology"
+    year: 2014
+    doi: "10.1093/oso/9780199666454.003.0004"
