@@ -17,9 +17,9 @@
 <p align="center">
   <a href="https://anyexpjay.github.io/chronoferra-theory/"><strong>Live Research Website</strong></a> ·
   <a href="publications/Chronoferra_Theory_Research_Paper.pdf"><strong>Download Full 56-Page Paper (PDF, 939 KB)</strong></a> ·
-  <a href="https://archive.org/details/chronoferra-theory-research-paper"><strong>Internet Archive</strong></a> ·
   <a href="https://medium.com/chronoferra-theory"><strong>Medium Publication</strong></a> ·
-  <a href="https://chronoferratheory.substack.com/"><strong>Substack Research Notes</strong></a> ·
+  <a href="https://chronoferratheory.substack.com/"><strong>Substack Notes</strong></a> ·
+  <a href="https://chronoferrastudy.substack.com/"><strong>Substack Journal</strong></a> ·
   <a href="RESEARCH_SCOPE.md"><strong>Research Scope</strong></a> ·
   <a href="CITATION.cff"><strong>Cite (CFF)</strong></a>
 </p>
@@ -133,12 +133,13 @@ chronoferra-theory/
 ├── publications/
 │   └── Chronoferra_Theory_Research_Paper.pdf  # Complete 56-page research manuscript (v1.0, 939 KB)
 ├── scripts/
-│   └── generate_numerical_figures.py          # Reproducible Python/NumPy/Matplotlib plot generator
+│   ├── generate_numerical_figures.py          # Series 1 reproducible NumPy/Matplotlib figures
+│   └── generate_series2_figures.py            # Series 2 JAY scaling & C.U.E. mass sensitivity figures
 ├── assets/
 │   ├── css/style.css & js/main.js             # Responsive UI & interactive SI audit calculator
-│   ├── images/                                # Branding, hero, Crack, dimensions, threads, cosmology
-│   ├── figures/                               # Numerical plots, JAY map, C.U.E., stages, roadmap
-│   └── article-covers/                        # Custom editorial covers for Medium & Substack series
+│   ├── images/                                # Branding, hero, Crack, dimensions, threads, cosmology, Series 2 comparisons
+│   ├── figures/                               # Numerical plots, JAY map, C.U.E., stages, roadmap, Series 2 scaling
+│   └── article-covers/                        # Custom editorial covers for Medium & Substack Series 1 & 2
 └── .github/workflows/pages.yml                # GitHub Pages deployment workflow
 ```
 
@@ -146,23 +147,44 @@ chronoferra-theory/
 
 ## Publications & Cross-Platform Research Directory
 
-### A. Complete Research Papers & Archival Preservation
+### A. Complete Research Papers & Preservation Status
 - **Research Paper (GitHub Pages Direct PDF):** [The Chronoferra Theory — Comprehensive Research Paper (v1.0, 30 Dec 2026)](publications/Chronoferra_Theory_Research_Paper.pdf)
-- **Internet Archive Preservation Item:** [archive.org/details/chronoferra-theory-research-paper](https://archive.org/details/chronoferra-theory-research-paper) (contains the primary 56-page PDF plus the companion explanatory guide *Understanding the Chronoferra Theory* in [PDF](https://archive.org/download/chronoferra-theory-research-paper/Understanding_the_Chronoferra_Theory.pdf), [HTML](https://archive.org/download/chronoferra-theory-research-paper/Understanding_the_Chronoferra_Theory.html), and [Markdown](https://archive.org/download/chronoferra-theory-research-paper/Understanding_the_Chronoferra_Theory.md))
+- **Preservation Notice:** GitHub (`anyexpjay/chronoferra-theory`) and GitHub Pages serve as the active verified public archive for the Version 1.0 PDF and reproducible figures. A prior Internet Archive upload (`chronoferra-theory-research-paper`) is currently unavailable (`HTTP 404 / is_dark`) and omitted from active links until restored.
 
-### B. Medium Research Series ([medium.com/chronoferra-theory](https://medium.com/chronoferra-theory))
+### B. Series 1 — Medium & Substack (Author Channels: Jayansh Jaiminee · 30 Dec 2026)
+
+#### Medium Publication ([medium.com/chronoferra-theory](https://medium.com/chronoferra-theory))
 1. [Introducing the Chronoferra Theory: A Proposed Framework for Time, Space and Dimensional Reality](https://medium.com/chronoferra-theory/introducing-the-chronoferra-theory-a-proposed-framework-for-time-space-and-dimensional-reality-7525c8187b6e)
 2. [The Chronoferra Crack: Exploring the Hypothesis of a Void Beyond Conventional Spacetime](https://medium.com/chronoferra-theory/the-chronoferra-crack-exploring-the-hypothesis-of-a-void-beyond-conventional-spacetime-1e21e6fa433d)
 3. [The Threads of Time: Understanding Chronoferra's Proposed Multidimensional Timeline Architecture](https://medium.com/chronoferra-theory/the-threads-of-time-understanding-chronoferras-proposed-multidimensional-timeline-architecture-ce23e17497dc)
 4. [The JAY Constant and Chronoferra Unified Equation: Examining the Mathematical Framework](https://medium.com/chronoferra-theory/the-jay-constant-and-chronoferra-unified-equation-examining-the-mathematical-framework-3353a8517f67)
 5. [From Conceptual Theory to Testable Physics: The Future Research Roadmap of Chronoferra](https://medium.com/chronoferra-theory/from-conceptual-theory-to-testable-physics-the-future-research-roadmap-of-chronoferra-3c4c87a2a7b5)
 
-### C. Substack Research Notes ([chronoferratheory.substack.com](https://chronoferratheory.substack.com/))
+#### Substack Research Notes ([chronoferratheory.substack.com](https://chronoferratheory.substack.com/))
 1. [Why I Developed the Chronoferra Theory: Exploring the Structure of Time and Reality](https://chronoferratheory.substack.com/p/why-i-developed-the-chronoferra-theory)
 2. [Inside the Chronoferra Model: A Step-by-Step Explanation of the Five Proposed Stages](https://chronoferratheory.substack.com/p/inside-the-chronoferra-model-a-step)
 3. [The JAY Constant: What the Mathematics Proposes and What Still Needs to Be Solved](https://chronoferratheory.substack.com/p/the-jay-constant-what-the-mathematics)
 4. [Black Holes, Wormholes and the Big Bang Through the Chronoferra Framework](https://chronoferratheory.substack.com/p/black-holes-wormholes-and-the-big)
 5. [The Unanswered Questions of Chronoferra: What Must Be Proven Next?](https://chronoferratheory.substack.com/p/the-unanswered-questions-of-chronoferra)
+
+### C. Series 2 — Medium & Substack (Independent Science Writing by Rahul Sharma · 31 Dec 2026)
+
+#### Medium Series ([medium.com/@dufebewu](https://medium.com/@dufebewu))
+1. [The Chronoferra Theory: A New Perspective on the Architecture of Time and Space](https://medium.com/@dufebewu/the-chronoferra-theory-a-new-perspective-on-the-architecture-of-time-and-space-f20948caffe7)
+2. [What Would Happen If the Chronoferra Crack Could Be Created?](https://medium.com/@dufebewu/what-would-happen-if-the-chronoferra-crack-could-be-created-b9025c4d7758)
+3. [The Threads of Time: How Chronoferra Describes Timelines, Universes and Dimensional Navigation](https://medium.com/@dufebewu/the-threads-of-time-how-chronoferra-describes-timelines-universes-and-dimensional-navigation-a4d489ee62de)
+4. [The JAY Constant and Chronoferra Unified Equation: A Detailed Mathematical Investigation](https://medium.com/@dufebewu/the-jay-constant-and-chronoferra-unified-equation-a-detailed-mathematical-investigation-4951ba39bd80)
+5. [Black Holes, Wormholes and the Big Bang: A Chronoferra Interpretation of Cosmological Phenomena](https://medium.com/@dufebewu/black-holes-wormholes-and-the-big-bang-a-chronoferra-interpretation-of-cosmological-phenomena-c412badbb7f7)
+
+#### Substack — Chronoferra Research Journal ([chronoferrastudy.substack.com](https://chronoferrastudy.substack.com/))
+1. [Inside Chronoferra: Exploring the Proposed Architecture of Reality](https://chronoferrastudy.substack.com/p/inside-chronoferra-architecture-of-reality)
+2. [What the Chronoferra Crack Would Mean for Our Understanding of Time](https://chronoferrastudy.substack.com/p/what-the-chronoferra-crack-would)
+3. [The Five Stages of Chronoferra's Proposed Dimensional Traversal](https://chronoferrastudy.substack.com/p/the-five-stages-of-chronoferras-proposed)
+4. [Can the JAY Constant Provide a Mathematical Foundation for Dimensional Movement?](https://chronoferrastudy.substack.com/p/can-the-jay-constant-provide-a-mathematical)
+5. [The Future of Chronoferra Theory: Its Mathematical Implications and Research Possibilities](https://chronoferrastudy.substack.com/p/the-future-of-chronoferra-theory)
+
+### Explore Chronoferra Portal
+- **[Foundations & The Chronoferra Crack](https://anyexpjay.github.io/chronoferra-theory/#crack)** · **[Dimensional Architecture & Threads](https://anyexpjay.github.io/chronoferra-theory/#threads)** · **[Mathematics, JAY Parameter & C.U.E.](https://anyexpjay.github.io/chronoferra-theory/#mathematics)** · **[Cosmology](https://anyexpjay.github.io/chronoferra-theory/#cosmology)** · **[Research Roadmap](https://anyexpjay.github.io/chronoferra-theory/#future-research)**
 
 ---
 

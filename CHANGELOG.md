@@ -2,6 +2,14 @@
 
 All notable releases and documented updates to The Chronoferra Theory public research portal, manuscript archive, and reproducibility assets are recorded here.
 
+## [1.0.2] - 2026-12-31
+
+### Added
+- Expanded the website **Research Articles & Publications** directory (`index.html`) and `README.md` with the complete 20-article chronological index across **Series 1** (`medium.com/chronoferra-theory`, `chronoferratheory.substack.com`) and **Series 2** (`medium.com/@dufebewu`, `chronoferrastudy.substack.com`), complete with cover artwork thumbnails, categories, dates, and verified public links.
+- Added the **Explore Chronoferra by Research Theme** navigation grid (`#explore-chronoferra`) connecting interactive portal sections to matching long-form essays and analytical journal notes.
+- Committed Series 2 reproducible Python scripts (`scripts/generate_series2_figures.py`), comparative diagrams (`assets/images/series-2/`), numerical plots (`assets/figures/series-2/`), article cover artwork (`assets/article-covers/medium-series-2/`, `assets/article-covers/substack-series-2/`), and profile branding assets (`assets/images/branding/chronoferra-banner-profile.*`, `assets/images/branding/rahul-sharma-avatar-illustrative.jpg`).
+- Updated archival link status transparently to remove the currently unavailable (`HTTP 404 / is_dark`) Internet Archive URL until restored while maintaining direct open access via GitHub and GitHub Pages.
+
 ## [1.0.1] - 2026-12-30
 
 ### Updated

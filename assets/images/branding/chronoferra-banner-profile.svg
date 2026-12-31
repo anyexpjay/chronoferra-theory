@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A13"/>
+      <stop offset="52%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="voidCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#010205"/>
+      <stop offset="58%" stop-color="#04070F"/>
+      <stop offset="86%" stop-color="#0E172A" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#1D4ED8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#060A13" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E5C158" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#B8860B" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#060A13" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A7209"/>
+      <stop offset="50%" stop-color="#E5C158"/>
+      <stop offset="100%" stop-color="#C89D28"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#60A5FA"/>
+    </linearGradient>
+    <pattern id="majorGrid" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.5"/>
+    </pattern>
+    <pattern id="minorGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#172033" stroke-width="0.45" stroke-opacity="0.42"/>
+    </pattern>
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Deep midnight navy & charcoal canvas -->
+  <rect width="1600" height="520" fill="url(#bgGrad)"/>
+  <rect width="1600" height="520" fill="url(#minorGrid)"/>
+  <rect width="1600" height="520" fill="url(#majorGrid)"/>
+  <line x1="120" y1="24" x2="120" y2="32" stroke="#334155" stroke-width="1"/><line x1="120" y1="488" x2="120" y2="496" stroke="#334155" stroke-width="1"/><line x1="200" y1="24" x2="200" y2="32" stroke="#334155" stroke-width="1"/><line x1="200" y1="488" x2="200" y2="496" stroke="#334155" stroke-width="1"/><line x1="280" y1="24" x2="280" y2="32" stroke="#334155" stroke-width="1"/><line x1="280" y1="488" x2="280" y2="496" stroke="#334155" stroke-width="1"/><line x1="360" y1="24" x2="360" y2="32" stroke="#334155" stroke-width="1"/><line x1="360" y1="488" x2="360" y2="496" stroke="#334155" stroke-width="1"/><line x1="440" y1="24" x2="440" y2="32" stroke="#334155" stroke-width="1"/><line x1="440" y1="488" x2="440" y2="496" stroke="#334155" stroke-width="1"/><line x1="520" y1="24" x2="520" y2="32" stroke="#334155" stroke-width="1"/><line x1="520" y1="488" x2="520" y2="496" stroke="#334155" stroke-width="1"/><line x1="600" y1="24" x2="600" y2="32" stroke="#334155" stroke-width="1"/><line x1="600" y1="488" x2="600" y2="496" stroke="#334155" stroke-width="1"/><line x1="680" y1="24" x2="680" y2="32" stroke="#334155" stroke-width="1"/><line x1="680" y1="488" x2="680" y2="496" stroke="#334155" stroke-width="1"/><line x1="760" y1="24" x2="760" y2="32" stroke="#334155" stroke-width="1"/><line x1="760" y1="488" x2="760" y2="496" stroke="#334155" stroke-width="1"/><line x1="840" y1="24" x2="840" y2="32" stroke="#334155" stroke-width="1"/><line x1="840" y1="488" x2="840" y2="496" stroke="#334155" stroke-width="1"/><line x1="920" y1="24" x2="920" y2="32" stroke="#334155" stroke-width="1"/><line x1="920" y1="488" x2="920" y2="496" stroke="#334155" stroke-width="1"/><line x1="1000" y1="24" x2="1000" y2="32" stroke="#334155" stroke-width="1"/><line x1="1000" y1="488" x2="1000" y2="496" stroke="#334155" stroke-width="1"/><line x1="1080" y1="24" x2="1080" y2="32" stroke="#334155" stroke-width="1"/><line x1="1080" y1="488" x2="1080" y2="496" stroke="#334155" stroke-width="1"/><line x1="1160" y1="24" x2="1160" y2="32" stroke="#334155" stroke-width="1"/><line x1="1160" y1="488" x2="1160" y2="496" stroke="#334155" stroke-width="1"/><line x1="1240" y1="24" x2="1240" y2="32" stroke="#334155" stroke-width="1"/><line x1="1240" y1="488" x2="1240" y2="496" stroke="#334155" stroke-width="1"/><line x1="1320" y1="24" x2="1320" y2="32" stroke="#334155" stroke-width="1"/><line x1="1320" y1="488" x2="1320" y2="496" stroke="#334155" stroke-width="1"/><line x1="1400" y1="24" x2="1400" y2="32" stroke="#334155" stroke-width="1"/><line x1="1400" y1="488" x2="1400" y2="496" stroke="#334155" stroke-width="1"/><line x1="1480" y1="24" x2="1480" y2="32" stroke="#334155" stroke-width="1"/><line x1="1480" y1="488" x2="1480" y2="496" stroke="#334155" stroke-width="1"/>
+
+  <!-- Subtle atmospheric fields around right-side conceptual void -->
+  <circle cx="1225" cy="260" r="300" fill="url(#blueAura)"/>
+  <circle cx="1225" cy="260" r="210" fill="url(#goldAura)"/>
+
+  <!-- Interconnected Temporal Threads -->
+  <path d="M -20 100 C 430 150, 1040 170, 1620 360" fill="none" stroke="url(#blueGrad)" stroke-width="0.9" stroke-opacity="0.22"/><path d="M -20 132 C 448 172, 1040 188, 1620 340" fill="none" stroke="url(#goldGrad)" stroke-width="0.9" stroke-opacity="0.44"/><path d="M -20 164 C 466 194, 1040 206, 1620 320" fill="none" stroke="url(#blueGrad)" stroke-width="1.3" stroke-opacity="0.44"/><path d="M -20 196 C 484 216, 1040 224, 1620 300" fill="none" stroke="url(#goldGrad)" stroke-width="1.3" stroke-opacity="0.72"/><path d="M -20 228 C 502 238, 1040 242, 1620 280" fill="none" stroke="url(#blueGrad)" stroke-width="1.9" stroke-opacity="0.72"/><path d="M -20 260 C 520 260, 1040 260, 1620 260" fill="none" stroke="url(#goldGrad)" stroke-width="1.9" stroke-opacity="0.72"/><path d="M -20 292 C 538 282, 1040 278, 1620 240" fill="none" stroke="url(#blueGrad)" stroke-width="1.9" stroke-opacity="0.72"/><path d="M -20 324 C 556 304, 1040 296, 1620 220" fill="none" stroke="url(#goldGrad)" stroke-width="1.3" stroke-opacity="0.72"/><path d="M -20 356 C 574 326, 1040 314, 1620 200" fill="none" stroke="url(#blueGrad)" stroke-width="1.3" stroke-opacity="0.44"/><path d="M -20 388 C 592 348, 1040 332, 1620 180" fill="none" stroke="url(#goldGrad)" stroke-width="0.9" stroke-opacity="0.44"/><path d="M -20 420 C 610 370, 1040 350, 1620 160" fill="none" stroke="url(#blueGrad)" stroke-width="0.9" stroke-opacity="0.22"/>
+
+  <!-- Conceptual Higher-Dimensional Ellipses & Crack Manifold -->
+  <ellipse cx="1225" cy="260" rx="225" ry="86" transform="rotate(-22 1225 260)" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.55" filter="url(#glow)"/>
+  <ellipse cx="1225" cy="260" rx="225" ry="86" transform="rotate(24 1225 260)" fill="none" stroke="#E5C158" stroke-width="1.6" stroke-opacity="0.62" filter="url(#glow)"/>
+  <circle cx="1225" cy="260" r="158" fill="none" stroke="#334155" stroke-width="1" stroke-dasharray="4 6"/>
+
+  <!-- Central Void Emblem -->
+  <circle cx="1225" cy="260" r="102" fill="url(#voidCore)" stroke="#E5C158" stroke-width="2"/>
+  <circle cx="1225" cy="260" r="82" fill="#020307" stroke="#38BDF8" stroke-width="1.1" stroke-opacity="0.7" stroke-dasharray="6 5"/>
+  <circle cx="1225" cy="260" r="4" fill="#38BDF8"/>
+
+  <!-- Reference nodes on orbital intersections -->
+  <circle cx="1055" cy="195" r="4" fill="#E5C158"/>
+  <circle cx="1395" cy="325" r="4" fill="#E5C158"/>
+  <circle cx="1062" cy="328" r="4" fill="#38BDF8"/>
+  <circle cx="1388" cy="192" r="4" fill="#38BDF8"/>
+
+  <text x="1225" y="246" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, Menlo, monospace" font-size="11" letter-spacing="2.2">NON-METRIC VOID</text>
+  <text x="1225" y="284" text-anchor="middle" fill="#E5C158" font-family="ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1.6">CONCEPTUAL MODEL</text>
+
+  <!-- Left Editorial Panel -->
+  <rect x="76" y="84" width="880" height="352" rx="14" fill="#070B14" fill-opacity="0.90" stroke="#1E293B" stroke-width="1.4"/>
+  <line x1="76" y1="84" x2="956" y2="84" stroke="url(#goldGrad)" stroke-width="2" stroke-opacity="0.65"/>
+
+  <!-- Badge Pill -->
+  <rect x="112" y="122" width="338" height="28" rx="14" fill="#0F172A" stroke="#D4AF37" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="281" y="140" text-anchor="middle" fill="#E5C158" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.8">INDEPENDENT RESEARCH PUBLICATION</text>
+
+  <!-- Required Main Title & Subtitle -->
+  <text x="112" y="208" fill="#F8FAFC" font-family="Georgia, 'Times New Roman', serif" font-size="50" font-weight="700" letter-spacing="2.8">CHRONOFERRA THEORY</text>
+  <text x="114" y="256" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="23.5" font-weight="500" letter-spacing="0.4">“Exploring Time, Space and Dimensional Reality”</text>
+
+  <line x1="114" y1="292" x2="916" y2="292" stroke="#1E293B" stroke-width="1.2"/>
+
+  <!-- Context & Authorship Attribution -->
+  <text x="114" y="330" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16">Proposed Theoretical Framework by <tspan fill="#F8FAFC" font-weight="600">Jayansh Jaiminee</tspan>  ·  Independent Critical Analysis &amp; Science Writing</text>
+  <text x="114" y="366" fill="#38BDF8" font-family="ui-monospace, Menlo, monospace" font-size="13.5" letter-spacing="0.7">Void Mechanics  ·  Temporal Threads  ·  JAY Parameter  ·  Spacetime Topology</text>
+  <text x="114" y="400" fill="#94A3B8" font-family="ui-monospace, Menlo, monospace" font-size="11.5">Conceptual visualization — Distinguishes speculative hypotheses from established general relativity &amp; particle physics</text>
+</svg>

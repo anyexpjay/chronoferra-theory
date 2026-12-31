@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  
+  <defs>
+    <radialGradient id="voidCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#010205"/>
+      <stop offset="60%" stop-color="#050812"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="coordGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#38BDF8"/></marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#E5C158"/></marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#34D399"/></marker>
+    <marker id="arrowCoral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#F87171"/></marker>
+  </defs>
+
+  <rect width="1200" height="760" fill="#070B14"/>
+  <rect width="1200" height="760" fill="url(#coordGrid)"/>
+  <text x="600" y="44" text-anchor="middle" fill="#F8FAFC" font-family="Georgia, serif" font-size="25" font-weight="700">General Relativity vs. The Chronoferra Framework</text>
+  <text x="600" y="70" text-anchor="middle" fill="#E5C158" font-family="ui-monospace, monospace" font-size="12.5">SIDE-BY-SIDE COMPARISON OF ESTABLISHED FIELD EQUATIONS AND CHRONOFERRA'S SPECULATIVE EXTENSIONS</text>
+
+  <!-- Left: General Relativity -->
+  <rect x="44" y="100" width="535" height="618" rx="14" fill="#0D1526" stroke="#34D399" stroke-width="1.8"/>
+  <text x="72" y="136" fill="#34D399" font-family="ui-monospace, monospace" font-size="12" font-weight="700">ESTABLISHED BASELINE · GENERAL RELATIVITY</text>
+  <text x="72" y="166" fill="#F8FAFC" font-family="Georgia, serif" font-size="22" font-weight="700">4D Lorentzian Spacetime</text>
+
+  <rect x="72" y="188" width="479" height="62" rx="8" fill="#070B14" stroke="#34D399" stroke-opacity="0.5"/>
+  <text x="311" y="226" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, monospace" font-size="18" font-weight="700">G_μν + Λg_μν = (8πG/c⁴) T_μν</text>
+
+  <rect x="72" y="270" width="479" height="86" rx="8" fill="#070B14" stroke="#1E293B"/>
+  <text x="90" y="296" fill="#34D399" font-size="13.5" font-weight="700">1. Metric &amp; Causal Structure</text>
+  <text x="90" y="318" fill="#CBD5E1" font-size="12.5">Metric tensor g_μν sets proper time τ, light cones, and geodesic</text>
+  <text x="90" y="338" fill="#CBD5E1" font-size="12.5">motion. Verified via 1 mm clocks [NIST/JILA] &amp; LIGO/Planck [ESA].</text>
+
+  <rect x="72" y="370" width="479" height="86" rx="8" fill="#070B14" stroke="#1E293B"/>
+  <text x="90" y="396" fill="#34D399" font-size="13.5" font-weight="700">2. Covariant Conservation</text>
+  <text x="90" y="418" fill="#CBD5E1" font-size="12.5">Contracted Bianchi identity ∇_μ G^μν ≡ 0 strictly enforces</text>
+  <text x="90" y="438" fill="#CBD5E1" font-size="12.5">local energy–momentum conservation ∇_μ T^μν = 0 [Choquet-Bruhat].</text>
+
+  <rect x="72" y="470" width="479" height="86" rx="8" fill="#070B14" stroke="#1E293B"/>
+  <text x="90" y="496" fill="#34D399" font-size="13.5" font-weight="700">3. Vacuum Meaning (T_μν = 0)</text>
+  <text x="90" y="518" fill="#CBD5E1" font-size="12.5">Implies Ricci-flatness R_μν = 0 (at Λ=0), NOT zero curvature:</text>
+  <text x="90" y="538" fill="#CBD5E1" font-size="12.5">Schwarzschild vacuum retains non-zero Riemann curvature R_μνρσ.</text>
+
+  <rect x="72" y="570" width="479" height="122" rx="8" fill="#070B14" stroke="#1E293B"/>
+  <text x="90" y="596" fill="#34D399" font-size="13.5" font-weight="700">4. Extreme Geometries</text>
+  <text x="90" y="618" fill="#CBD5E1" font-size="12.5">• Black holes: one-way event horizon causal boundary.</text>
+  <text x="90" y="640" fill="#CBD5E1" font-size="12.5">• Wormholes: mathematical throat metrics violating Weak Energy Cond.</text>
+  <text x="90" y="662" fill="#CBD5E1" font-size="12.5">• Cosmology: ~380 kyr 2.7 K CMB, ~13.8 Gyr expansion history.</text>
+
+  <!-- Right: Chronoferra Proposal -->
+  <rect x="621" y="100" width="535" height="618" rx="14" fill="#0D1526" stroke="#E5C158" stroke-width="1.8"/>
+  <text x="649" y="136" fill="#E5C158" font-family="ui-monospace, monospace" font-size="12" font-weight="700">SPECULATIVE FRAMEWORK · CHRONOFERRA THEORY</text>
+  <text x="649" y="166" fill="#F8FAFC" font-family="Georgia, serif" font-size="22" font-weight="700">Non-Metric Void + 5D/6D Thread-Space</text>
+
+  <rect x="649" y="188" width="479" height="62" rx="8" fill="#070B14" stroke="#E5C158" stroke-opacity="0.5"/>
+  <text x="888" y="226" text-anchor="middle" fill="#FDE68A" font-family="ui-monospace, monospace" font-size="15" font-weight="700">G_μν + Λg_μν = (8πG/c⁴)(T_μν + S_μν[ρ_C])</text>
+
+  <rect x="649" y="270" width="479" height="86" rx="8" fill="#070B14" stroke="#1E293B"/>
+  <text x="667" y="296" fill="#E5C158" font-size="13.5" font-weight="700">1. Hypothesized Chronoferra Crack</text>
+  <text x="667" y="318" fill="#CBD5E1" font-size="12.5">Proposes symmetrical annihilation clears fields and metric (t=0),</text>
+  <text x="667" y="338" fill="#F87171" font-size="12.5">lifting an observer into a 5D/6D frame. Unverified; needs action.</text>
+
+  <rect x="649" y="370" width="479" height="86" rx="8" fill="#070B14" stroke="#1E293B"/>
+  <text x="667" y="396" fill="#E5C158" font-size="13.5" font-weight="700">2. Required Bianchi Exchange</text>
+  <text x="667" y="418" fill="#CBD5E1" font-size="12.5">Audited extension demands ∇_μ(T^μν + S^μν) = 0, or explicit</text>
+  <text x="667" y="438" fill="#CBD5E1" font-size="12.5">inter-sector transfer vector ∇_μ T^μν = Q^ν = −∇_μ S^μν.</text>
+
+  <rect x="649" y="470" width="479" height="86" rx="8" fill="#070B14" stroke="#1E293B"/>
+  <text x="667" y="496" fill="#E5C158" font-size="13.5" font-weight="700">3. JAY Parameter &amp; C.U.E.</text>
+  <text x="667" y="518" fill="#CBD5E1" font-size="12.5">Four draft forms (W/m³, W, dimless, m⁻²) require separation into</text>
+  <text x="667" y="538" fill="#CBD5E1" font-size="12.5">P_V, ε_C, S_μν. C.U.E. holds conditionally for m_trav = m_pair.</text>
+
+  <rect x="649" y="570" width="479" height="122" rx="8" fill="#070B14" stroke="#1E293B"/>
+  <text x="667" y="596" fill="#E5C158" font-size="13.5" font-weight="700">4. Reinterpreted Phenomena</text>
+  <text x="667" y="618" fill="#CBD5E1" font-size="12.5">• Black holes: proposed natural Crack gateways (unconfirmed).</text>
+  <text x="667" y="640" fill="#CBD5E1" font-size="12.5">• Wormholes: proposed thread-to-thread topological bridges.</text>
+  <text x="667" y="662" fill="#CBD5E1" font-size="12.5">• Big Bang: looping or branching parent-thread spawn event.</text>
+</svg>
